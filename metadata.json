@@ -1,0 +1,6 @@
+{
+  "name": "Gerador e Otimizador de Currículos IA",
+  "description": "Crie, edite e organize os seus currículos profissionais personalizados por Inteligência Artificial de acordo com os requisitos rigorosos das vagas de emprego.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
